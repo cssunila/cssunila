@@ -1,4 +1,4 @@
-# Computer Student Society Universitas Lampung
+# Computer Science Showdown Universitas Lampung
 
 Welcome to the official GitHub organization of CSS UNILA.
 
