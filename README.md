@@ -34,6 +34,9 @@ We welcome contributions from members and collaborators.
 </ul>
 
 ## 📫 Contact
+<ul>
+  <li>Website: https://cssunila.com</li>
+  <li>Email: cssunila25@gmail.com</li>
+</ul>
 
-Website: https://cssunila.com
-Email: cssunila25@gmail.com
+
