@@ -1,16 +1,33 @@
-## Hi there 👋
+# Computer Student Society Universitas Lampung
 
-<!--
-**cssunila/cssunila** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to the official GitHub organization of CSS UNILA.
 
-Here are some ideas to get you started:
+## 🚀 Our Mission
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+We build software that supports academic activities, student organizations, and the wider community.
+
+## 🌟 Projects
+
+- CSS UNILA Website
+- Competition Registration System
+- Event Management Platform
+- Internal Organization Tools
+
+## 💻 Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase
+- PostgreSQL
+- Node.js
+
+## 🤝 Contributing
+
+We welcome contributions from members and collaborators.
+
+## 📫 Contact
+
+Website: https://cssunila.org
+Email: contact@cssunila.org
