@@ -9,9 +9,7 @@ We build software that supports academic activities, student organizations, and 
 ## 🌟 Projects
 
 - CSS UNILA Website
-- Competition Registration System
-- Event Management Platform
-- Internal Organization Tools
+- LCT-K Website
 
 ## 💻 Tech Stack
 
@@ -26,8 +24,16 @@ We build software that supports academic activities, student organizations, and 
 ## 🤝 Contributing
 
 We welcome contributions from members and collaborators.
+# For 2026
+<ul>
+  <li>M. Rafly Saputra <a href="github.com/Raflysaputra23">(Github)</a></li>
+  <li>Rifan habibi <a href="#">(Github)</a></li>
+  <li>Nur Ramadhani <a href="#">(Github)</a></li>
+  <li>Khairi <a href="#">(Github)</a></li>
+  <li>Ragah <a href="#">(Github)</a></li>
+</ul>
 
 ## 📫 Contact
 
-Website: https://cssunila.org
-Email: contact@cssunila.org
+Website: https://cssunila.com
+Email: cssunila25@gmail.com
