@@ -28,6 +28,7 @@ We welcome contributions from members and collaborators.
 <ul>
   <li>M. Rafly Saputra <a href="https://github.com/Raflysaputra23">(Github)</a></li>
   <li>Rifan Habibi <a href="https://github.com/Rifanism">(Github)</a></li>
+  <li>Vincensius Daniel <a href="#">(Github)</a></li>
   <li>Nur Ramadhani <a href="https://github.com/ichidha">(Github)</a></li>
   <li>Khairi <a href="#">(Github)</a></li>
   <li>Ragah <a href="#">(Github)</a></li>
